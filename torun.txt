@@ -1,0 +1,17 @@
+HOW TO RUN — Bayesian A/B Testing
+=================================
+
+1. Install dependencies:
+       pip install -r requirements.txt
+
+2. Generate the synthetic A/B conversion experiment:
+       python3 src/generate_data.py
+
+3. Run the Bayesian analysis (conjugate + MCMC + frequentist contrast):
+       python3 src/bayesian.py
+
+Outputs:
+   reports/metrics.json    — P(B>A), credible interval, MCMC + z-test results
+   reports/posteriors.png  — posterior densities + posterior of the difference
+
+Or just run everything:  ./run.sh
