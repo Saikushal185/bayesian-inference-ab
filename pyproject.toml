@@ -1,0 +1,8 @@
+[project]
+name = "bayesian-inference-ab"
+version = "0.1.0"
+description = "Bayesian A/B testing: conjugate Beta-Binomial + from-scratch Metropolis MCMC"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
