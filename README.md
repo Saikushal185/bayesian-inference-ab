@@ -1,5 +1,7 @@
 # 🎲 Bayesian A/B Testing
 
+![CI](https://github.com/Saikushal185/bayesian-inference-ab/actions/workflows/ci.yml/badge.svg)
+
 A Bayesian take on the A/B test that answers the question stakeholders actually
 ask — *"what's the probability B is better, and by how much?"* — using a
 **conjugate Beta-Binomial** posterior, a **from-scratch Metropolis MCMC**
