@@ -34,7 +34,7 @@ def load_counts():
             int(g.loc["B", "sum"]), int(g.loc["B", "count"]))
 
 
-def metropolis_beta(conv, n, iters=40000, burn=5000):
+def metropolis_beta(conv: int, n: int, iters: int = 40000, burn: int = 5000):
     """Sample the posterior of a conversion rate via Metropolis (uniform prior).
 
     log-likelihood = conv*log(p) + (n-conv)*log(1-p); proposal = Gaussian walk.
